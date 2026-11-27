@@ -16,12 +16,13 @@
 <header class="top">
   <a class="brand" href="#">Anarchy Zombie Roleplay<span>生存手冊</span></a>
   <nav>
+    <a class="quiet" href="#items">查物資</a>
     <a class="quiet" href="https://discord.gg/qv4gDWRHey">Discord</a>
     <a class="btn btn-primary" href="https://cfx.re/join/3ygojao">加入伺服器</a>
   </nav>
 </header>
 
-<div class="hero" id="hero">
+<div class="hero has-scene" id="hero" style="--scene:url(img/hero.webp)">
   <div class="hero-copy">
     <p class="eyebrow">FiveM 殭屍生存 / 搜打撤</p>
     <h1>在殭屍佔領的洛聖都<br>活下來</h1>
@@ -75,6 +76,7 @@
     <a href="#level"><span>11</span>等級與組隊</a>
     <a href="#base"><span>12</span>基地與抄家</a>
     <a href="#keys"><span>13</span>按鍵與指令</a>
+    <a href="#items"><span>14</span>物資圖鑑</a>
   </aside>
 
   <main>
@@ -94,6 +96,7 @@
         <a href="#level"><span>11</span>等級與組隊</a>
         <a href="#base"><span>12</span>基地與抄家</a>
         <a href="#keys"><span>13</span>按鍵與指令</a>
+    <a href="#items"><span>14</span>物資圖鑑</a>
       </nav>
     </details>
 
@@ -251,6 +254,7 @@
       <span class="tag">06</span>
       <h2 class="sec">搜刮</h2>
       <p class="sec-lede">對著垃圾桶、廢車、軍用箱、藥櫃按住 <kbd>Alt</kbd> 打開互動，就能搜刮</p>
+      <figure class="shot"><img src="img/loot.webp" alt="廢棄倉庫地上打開的軍用箱" loading="lazy" width="2048" height="1152"></figure>
       <div class="table-wrap"><table>
         <thead><tr><th>目標</th><th class="n">搜刮時間</th><th class="n">冷卻</th></tr></thead>
         <tbody>
@@ -273,6 +277,8 @@
           <tr><td>其他地區</td><td class="n">1.0×</td><td>軍用箱：三級頭盔；藥櫃：二級防彈衣</td></tr>
         </tbody>
       </table></div>
+
+      <p>垃圾桶在哪裡都一樣：殭屍心臟、殭屍手、殭屍腳，運氣好有 5% 開出金塊。廢車主要是廢金屬和變異體樣本。想查某樣東西在哪裡最好拿，用 <a href="#items">14 物資圖鑑</a>。</p>
 
       <h3>死亡掉包</h3>
       <div class="note warn">死掉或重傷倒地時，身上的現金、黑錢、武器和物品會全部裝進一個箱子留在原地 15 分鐘，<strong>任何人都能打開</strong>。這就是「撤」的意義：搜到好東西，先回安全區放進倉庫</div>
@@ -301,6 +307,7 @@
       <span class="tag">08</span>
       <h2 class="sec">輻射區</h2>
       <p class="sec-lede">最好的武器箱在輻射區裡面，沒有防護進去每秒扣 8 血</p>
+      <figure class="shot"><img src="img/radiation.webp" alt="穿防化服的倖存者走過廢棄核電廠" loading="lazy" width="2048" height="1152"></figure>
       <div class="table-wrap"><table>
         <thead><tr><th>輻射區</th><th class="n">半徑</th><th class="n">消耗倍率</th><th>武器箱</th></tr></thead>
         <tbody>
@@ -337,9 +344,9 @@
       </table></div>
 
       <h3>工作台製作</h3>
-      <p>工作台在中央安全區和北方哨站。製作需要等級，用的多半是殭屍素材和金屬。</p>
+      <p>工作台在中央安全區和北方哨站。製作等級跟角色等級分開算，新角色就是 50 級，下表的配方現在都能直接做。材料多半是殭屍素材和金屬，完整配方查 <a href="#items">14 物資圖鑑</a>。</p>
       <div class="table-wrap"><table>
-        <thead><tr><th>物品</th><th class="n">需要等級</th></tr></thead>
+        <thead><tr><th>物品</th><th class="n">配方等級</th></tr></thead>
         <tbody>
           <tr><td>末日急救包</td><td class="n">1</td></tr>
           <tr><td>一級頭盔、防彈衣、背包</td><td class="n">10</td></tr>
@@ -479,11 +486,24 @@
       </table></div>
       <p class="muted">還有問題，到 <a href="https://discord.gg/qv4gDWRHey">Discord</a> 問</p>
     </section>
+    <section id="items">
+      <span class="tag">14</span>
+      <h2 class="sec">物資圖鑑</h2>
+      <p class="sec-lede">輸入物品名稱，查它從哪裡拿、拿來做什麼。資料直接從伺服器設定產生</p>
+      <div class="finder">
+        <input id="q" type="search" placeholder="搜尋物品，例如 鐵礦、濾芯、卡賓" autocomplete="off" aria-label="搜尋物品">
+        <div class="chips" id="chips"></div>
+      </div>
+      <p class="muted" id="count"></p>
+      <div class="items" id="results"></div>
+    </section>
   </main>
 </div>
 
 <footer>Anarchy Zombie Roleplay · 數字以伺服器目前設定為準，改版時可能調整</footer>
 
+<script src="data.js"></script>
+<script src="items.js"></script>
 <script>
 (() => {
   const links = [...document.querySelectorAll('.toc a')];
