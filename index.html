@@ -498,6 +498,49 @@
       <div class="items" id="results"></div>
     </section>
   </main>
+
+  <aside class="rail" aria-label="快速資料">
+    <div class="rail-card">
+      <h2>查物資</h2>
+      <form class="rail-search" id="railSearch">
+        <input type="search" placeholder="例如 鐵礦、濾芯" aria-label="查物資">
+      </form>
+    </div>
+    <div class="rail-card">
+      <h2>連線</h2>
+      <dl>
+        <dt>FiveM 代碼</dt><dd class="mono">3ygojao</dd>
+        <dt>Discord</dt><dd><a href="https://discord.gg/qv4gDWRHey">discord.gg/qv4gDWRHey</a></dd>
+      </dl>
+    </div>
+    <div class="rail-card">
+      <h2>刷新時間</h2>
+      <dl class="rows">
+        <dt>普通 BOSS</dt><dd class="mono">15 分</dd>
+        <dt>困難 BOSS</dt><dd class="mono">25 分</dd>
+        <dt>夢魘 BOSS</dt><dd class="mono">35 分</dd>
+        <dt>世界 BOSS</dt><dd class="mono">30 分</dd>
+        <dt>空投 / 墜機</dt><dd class="mono">30 分</dd>
+        <dt>定時屍潮</dt><dd class="mono">60 分</dd>
+        <dt>護送任務</dt><dd class="mono">10 分</dd>
+        <dt>539 開獎</dt><dd class="mono">30 分</dd>
+      </dl>
+    </div>
+    <div class="rail-card">
+      <h2>今天的抄家時段</h2>
+      <p class="mono big" id="raidToday">20:00–23:00</p>
+      <p class="muted small">以伺服器時間為準，其他時間基地不會被炸</p>
+    </div>
+    <div class="rail-card">
+      <h2>保命提醒</h2>
+      <ul class="tips">
+        <li>開槍會引來 140 m 內的殭屍</li>
+        <li>死掉身上全部掉在原地 15 分鐘</li>
+        <li>沒防護進輻射區每秒扣 8 血</li>
+        <li>兵種選了不能換</li>
+      </ul>
+    </div>
+  </aside>
 </div>
 
 <footer>Anarchy Zombie Roleplay · 數字以伺服器目前設定為準，改版時可能調整</footer>
@@ -519,6 +562,17 @@
   document.querySelectorAll('main section').forEach((s) => io.observe(s));
   const mobile = document.querySelector('.toc-mobile');
   mobile.addEventListener('click', (e) => { if (e.target.closest('a')) mobile.open = false; });
+  const windows = { 0: '14:00–23:00', 5: '20:00–24:00', 6: '14:00–24:00' };
+  const raid = document.getElementById('raidToday');
+  if (raid) raid.textContent = windows[new Date().getDay()] || '20:00–23:00';
+  const rs = document.getElementById('railSearch');
+  rs.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const q = document.getElementById('q');
+    q.value = rs.querySelector('input').value;
+    q.dispatchEvent(new Event('input'));
+    document.getElementById('items').scrollIntoView();
+  });
 })();
 </script>
 </body>
