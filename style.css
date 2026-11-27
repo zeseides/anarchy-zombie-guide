@@ -341,3 +341,19 @@ footer { border-top: 1px solid var(--line); padding: 32px; text-align: center; f
   .hero h1 { font-size: 72px; }
   .hero .lede { font-size: 20px; max-width: 600px; }
 }
+
+.item { scroll-margin-top: 96px; }
+.item.focus { border-color: var(--gold); }
+.item td a, .item .uses a { color: var(--gold-text); }
+.item td a:hover, .item .uses a:hover { color: var(--text); }
+a.ilink { color: inherit; border-bottom: 1px dotted var(--gold); }
+a.ilink:hover { color: var(--gold-text); }
+tr[id]:target td { background: var(--surface-2); }
+h3[id]:target { color: var(--gold-text); }
+.item td.need { font-size: 13px; color: var(--text-2); line-height: 1.7; }
+@media (max-width: 640px) {
+  .item tr { display: grid; grid-template-columns: 56px minmax(0, 1fr); }
+  .item td { border-top: 0; }
+  .item tr + tr { border-top: 1px solid var(--line); }
+  .item td.n, .item td.need { grid-column: 2; text-align: left; white-space: normal; padding-top: 0; }
+}
