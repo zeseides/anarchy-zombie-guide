@@ -268,11 +268,10 @@ td .sub { display: block; font-size: 13px; color: var(--ink-3); }
 .stat .fig small { font-family: var(--serif); font-size: 14px; color: var(--ink-3); margin-left: 4px; }
 
 .ranges { display: grid; gap: 8px; margin: 0 0 24px; }
-.range { display: grid; grid-template-columns: 112px 1fr 64px; align-items: center; gap: 16px; font-size: 15px; }
+.range { display: grid; grid-template-columns: 112px 1fr; align-items: center; gap: 16px; font-size: 15px; }
 .range .track { height: 8px; border: 1px solid var(--ink); }
 .range .track i { display: block; height: 100%; background: var(--ink-2); }
 .range.loud .track i { background: var(--red); }
-.range .m { font-family: var(--type); font-size: 14px; color: var(--ink-2); text-align: right; }
 
 kbd {
   display: inline-block; min-width: 26px;
@@ -321,7 +320,7 @@ footer { padding: 16px 32px 48px; text-align: center; font-family: var(--type); 
   .layout { margin: 8px; padding: 0 16px 48px; }
   h2.sec { font-size: 28px; }
   .cards.two { grid-template-columns: 1fr; }
-  .range { grid-template-columns: 88px 1fr 56px; gap: 12px; font-size: 14px; }
+  .range { grid-template-columns: 88px 1fr; gap: 12px; font-size: 14px; }
   th, td { padding: 10px 12px; font-size: 14px; }
 }
 
