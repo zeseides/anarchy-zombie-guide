@@ -102,6 +102,15 @@
     });
   };
 
+  const daily = document.getElementById('dailyRows');
+  if (daily) {
+    const goal = { zombie_kill: '擊殺殭屍 %', pvp_kill: '擊倒敵對玩家 %', loot: '搜刮物資箱 %', craft: '工作台製作 % 次', survive_time: '在線存活 % 分鐘' };
+    daily.innerHTML = (window.GUIDE_DAILY || []).map((t) => {
+      const g = goal[t.type] ? goal[t.type].replace('%', num(t.count)) : `${t.item ? itemLink(t.item.toLowerCase(), t.item) : esc(t.type)} ×${num(t.count)}`;
+      const r = [t.money ? `$${num(t.money)}` : '', t.black ? `比特幣 ${num(t.black)}` : '', ...(t.items || []).map((i) => `${itemLink(i.id, i.label)} ×${num(i.count)}`)].filter(Boolean).join('、');
+      return `<tr><td>${esc(t.title)}</td><td>${g}</td><td>${r}</td></tr>`;
+    }).join('');
+  }
   if (window.GUIDE_UPDATED) document.querySelectorAll('.updated').forEach((el) => { el.textContent = window.GUIDE_UPDATED; });
 
   q.addEventListener('input', () => { focusId = null; render(); });
