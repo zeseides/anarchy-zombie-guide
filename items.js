@@ -6,7 +6,7 @@
   const count = document.getElementById('count');
   const chips = document.getElementById('chips');
   const popular = ['iron', 'gold', 'pubg_vest_3', 'mask_filter', 'weapon_carbinerifle', 'zombie_skin', 'diamond', 'bandage'];
-  const kindLink = { 商店: '#shops', 製作: '#craft', 搜刮: '#loot-zones', 殭屍: '#zombies', BOSS: '#boss', 事件: '#airdrop', 輻射區: '#radiation', 任務: '#escort', 轉蛋: '#gacha', 簽到: '#checkin' };
+  const kindLink = { 商店: '#shops', 製作: '#craft', 搜刮: '#loot-zones', 殭屍: '#zombies', BOSS: '#boss', 事件: '#airdrop', 輻射區: '#radiation', 任務: '#escort', 每日任務: '#daily', 轉蛋: '#gacha', 簽到: '#checkin' };
   let focusId = null;
 
   const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -101,6 +101,17 @@
       });
     });
   };
+
+  const daily = document.getElementById('dailyRows');
+  if (daily) {
+    const goal = { zombie_kill: '擊殺殭屍 %', pvp_kill: '擊倒敵對玩家 %', loot: '搜刮物資箱 %', craft: '工作台製作 % 次', survive_time: '在線存活 % 分鐘' };
+    daily.innerHTML = (window.GUIDE_DAILY || []).map((t) => {
+      const g = goal[t.type] ? goal[t.type].replace('%', num(t.count)) : `${t.item ? itemLink(t.item.toLowerCase(), t.item) : esc(t.type)} ×${num(t.count)}`;
+      const r = [t.money ? `$${num(t.money)}` : '', t.black ? `比特幣 ${num(t.black)}` : '', ...(t.items || []).map((i) => `${itemLink(i.id, i.label)} ×${num(i.count)}`)].filter(Boolean).join('、');
+      return `<tr><td>${esc(t.title)}</td><td>${g}</td><td>${r}</td></tr>`;
+    }).join('');
+  }
+  if (window.GUIDE_UPDATED) document.querySelectorAll('.updated').forEach((el) => { el.textContent = window.GUIDE_UPDATED; });
 
   q.addEventListener('input', () => { focusId = null; render(); });
   window.addEventListener('hashchange', openFromHash);

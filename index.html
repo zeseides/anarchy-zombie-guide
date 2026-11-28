@@ -23,7 +23,7 @@
 </header>
 
 <div class="hero" id="hero">
-  <div class="file-meta"><span>LSPD / 疫情應變小組 · 內部檔案</span><span>案號 AZR-3YGOJAO</span><span>解密等級 公開</span></div>
+  <div class="file-meta"><span>LSPD / 疫情應變小組 · 內部檔案</span><span>案號 AZR-3YGOJAO</span><span>最後更新 <b class="updated">2026-11-28</b></span></div>
   <div class="hero-copy">
     <p class="eyebrow">FiveM 殭屍生存 / 搜打撤</p>
     <h1>在殭屍佔領的洛聖都<br>活下來</h1>
@@ -202,6 +202,28 @@
         <div class="range loud"><span>爆炸</span><div class="track"><i style="width:100%"></i></div><span class="m">220 m</span></div>
       </div>
       <div class="note warn"><strong>天氣和夜晚會讓殭屍更敏感。</strong>晚上 20 點到早上 6 點聽覺範圍加 50%；暴雨 1.45 倍、暴風雨 1.75 倍、濃霧 1.85 倍，濃霧時能見度只剩 18%。按 <kbd>N</kbd> 開夜視，<kbd>G</kbd> 開手電筒</div>
+
+      <h3 id="infection">被咬會感染</h3>
+      <p>被殭屍攻擊時有 65% 機率感染，第一次感染度是 8–15%，已經感染再被咬每次再加 6–14%。感染後病毒會自己變重，每 5 秒加 0.35%，什麼都不做大約 23 分鐘從 1% 走到 100%，到 100% 直接死亡，身上東西照樣全掉。</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th>階段</th><th>感染度</th><th>症狀</th></tr></thead>
+        <tbody>
+          <tr><td>輕度潛伏</td><td class="n">1–30%</td><td>偶爾咳嗽，體力消耗多 15%</td></tr>
+          <tr><td>中度發作</td><td class="n">30–65%</td><td>發燒暈眩、視野晃動，體力消耗多 35%，發作時扣 1 血</td></tr>
+          <tr><td>重度瀕危</td><td class="n hot">65–100%</td><td>幻覺、劇烈咳嗽，體力消耗多 65%，發作時扣 3 血，12% 機率腿軟跌倒</td></tr>
+        </tbody>
+      </table></div>
+      <p>治療有兩種方式，全部收比特幣：</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th>方式</th><th>效果</th><th class="n">價格</th></tr></thead>
+        <tbody>
+          <tr><td>密醫 · 病毒抑制劑</td><td>感染度 -40%</td><td class="n">150,000</td></tr>
+          <tr><td>密醫 · 高純度抗體血清</td><td>完全根除</td><td class="n">500,000</td></tr>
+          <tr><td>隨身 · 過期病毒抑制劑<span class="sub">黑市軍火商，5 秒注射</span></td><td>感染度 -25%</td><td class="n">300,000</td></tr>
+          <tr><td>隨身 · 軍用級抗體血清<span class="sub">黑市軍火商，8 秒注射</span></td><td>完全根除</td><td class="n">1,000,000</td></tr>
+        </tbody>
+      </table></div>
+      <p>密醫有三位，地圖上有標記：葡萄籽農舍的史密斯博士、奇力耶德山邪教營地附近的烏鴉、沙漠廢棄工地的屠夫，走近按 <kbd>E</kbd>。密醫比隨身藥便宜，但都在城外，感染重了再跑可能來不及。</p>
     </section>
 
     <section id="boss">
@@ -365,6 +387,14 @@
       <h3>武器改裝</h3>
       <p>安全區地下有軍火改裝師，可以加裝滅音器、瞄準鏡、握把、手電筒和塗裝，也能強化傷害和後座力，最高 5 級。</p>
       <div class="note warn">武器每開一槍都會磨損。耐久低於 25% 時有機率卡彈，記得找改裝師修理，每點耐久 $5,000</div>
+
+      <h3 id="radio">廢土無線電</h3>
+      <p>在 24/7 便利商店買廢土無線電（$200,000）和舊式乾電池（$1,000），背包裡有無線電就能按 <kbd>F9</kbd> 打開。頻道從 1.0 到 999.9，同頻道的人都聽得到你。</p>
+      <ul>
+        <li>3,000 公尺內收訊清楚，越遠雜訊越多，超過 5,000 公尺完全斷訊</li>
+        <li>開著無線電每分鐘耗 2% 電量，沒電要換電池</li>
+        <li>有幾個加密頻道要密碼才能進，密碼要自己在遊戲裡打聽</li>
+      </ul>
     </section>
 
     <section id="economy">
@@ -376,10 +406,10 @@
       <div class="table-wrap"><table>
         <thead><tr><th>商店</th><th>賣什麼</th></tr></thead>
         <tbody>
-          <tr><td>24/7 便利商店</td><td>漢堡、水、汽水各 $1,000，修車包 $50,000</td></tr>
+          <tr><td>24/7 便利商店</td><td>漢堡、水、汽水各 $1,000，修車包 $50,000，廢土無線電 $200,000，舊式乾電池 $1,000</td></tr>
           <tr><td>補品商店</td><td>繃帶 $6,000，以及各種藥品</td></tr>
           <tr><td>軍火補給站</td><td>9mm 子彈 $80、刀、球棒、C4、大鐵鎚；手槍要持槍證</td></tr>
-          <tr><td>黑市軍火商<span class="sub">中央安全區</span></td><td>突擊步槍、霰彈槍、散彈與 5.56 子彈、防化服、防毒面具、濾芯，全部收比特幣</td></tr>
+          <tr><td>黑市軍火商<span class="sub">中央安全區</span></td><td>突擊步槍、霰彈槍、散彈與 5.56 子彈、防化服、防毒面具、濾芯、病毒抑制劑、抗體血清，全部收比特幣</td></tr>
         </tbody>
       </table></div>
 
@@ -390,6 +420,7 @@
           <tr id="escort"><td>護送倖存者</td><td>有 2 人以上在線時每 10 分鐘出一個任務，20 分鐘內清掉殭屍、把倖存者帶到撤離點<span class="sub">獎勵：現金 15,000–300,000、比特幣 5,000–500,000、鑽石與子彈</span></td></tr>
           <tr><td>玩家攤位</td><td>在中央交易區租攤位賣東西，每次 24 小時，最多上架 12 樣，成交抽稅 30%，下線也能收錢</td></tr>
           <tr><td>懸賞</td><td>在黑市懸賞終端對其他玩家下懸賞，最少 $1,000，稅 30%，持續 24 小時。被懸賞的人每 45 秒會在地圖上露出大概位置</td></tr>
+          <tr id="stocks"><td>股票</td><td>到中國信託銀行買賣股票，10 檔股價每 8 分鐘變動一次，每檔有跌停底線和漲停上限<span class="sub">穩健型 ±5%：中信金控、鴻海、日月光控股（400 起，150–1,200）；台積電、中國鋼鐵 ±8%（1,000 起，300–3,000）；三菱重工車業 ±12%、輝達 ±14%、特斯拉 ±20%、SpaceX ±22%（600 起，100–2,500）；陽明海運 ±15%（250 起，50–1,500）</span></td></tr>
           <tr><td>加密貨幣</td><td>輸入 <code>/crypto</code>，狗狗幣、比特幣、主席幣、美金每 5 分鐘變動一次價格</td></tr>
           <tr><td>539 彩券</td><td><code>/539</code>，每張 $5,000，每 30 分鐘開獎，5 個全中拿頭獎（獎池從 $1,000,000 起跳，每張彩券的 70% 會滾進獎池），中 4 個 $50,000，中 3 個 $5,000，中 2 個 $500</td></tr>
           <tr><td>廢土格鬥場</td><td>下注現金或黑錢，系統抽 5%</td></tr>
@@ -407,6 +438,13 @@
           <tr><td>20 次</td><td>黑錢 50,000、現金 $50,000</td></tr>
           <tr><td>30 次</td><td>銀行 $150,000、金條 ×5</td></tr>
         </tbody>
+      </table></div>
+
+      <h3 id="daily">每日任務</h3>
+      <p>輸入 <code>/daily</code> 打開任務面板，每天伺服器時間 00:00 重置。進度自動累計，完成後在面板領獎：</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th>任務</th><th>目標</th><th>獎勵</th></tr></thead>
+        <tbody id="dailyRows"></tbody>
       </table></div>
     </section>
 
@@ -474,7 +512,8 @@
           <tr><td><kbd>N</kbd></td><td>夜視鏡</td></tr>
           <tr><td><kbd>G</kbd></td><td>手電筒</td></tr>
           <tr><td><kbd>~</kbd></td><td>在線玩家列表</td></tr>
-          <tr><td><kbd>F7</kbd></td><td>生存終端、轉蛋、簽到共用這顆鍵，建議直接打指令</td></tr>
+          <tr><td><kbd>F7</kbd></td><td>生存終端、轉蛋、簽到、每日任務共用這顆鍵，建議直接打指令</td></tr>
+          <tr><td><kbd>F9</kbd></td><td>廢土無線電（背包要有無線電）</td></tr>
         </tbody>
       </table></div>
       <div class="table-wrap"><table>
@@ -482,6 +521,7 @@
         <tbody>
           <tr><td><code>/anarchy</code></td><td>生存終端：等級、天賦、組隊</td></tr>
           <tr><td><code>/checkin</code></td><td>每日簽到</td></tr>
+          <tr><td><code>/daily</code></td><td>每日任務</td></tr>
           <tr><td><code>/gacha</code></td><td>轉蛋</td></tr>
           <tr><td><code>/crypto</code></td><td>加密貨幣交易所</td></tr>
           <tr><td><code>/539</code></td><td>539 彩券</td></tr>
@@ -548,7 +588,7 @@
   </aside>
 </div>
 
-<footer>Anarchy Zombie Roleplay · 數字以伺服器目前設定為準，改版時可能調整</footer>
+<footer>Anarchy Zombie Roleplay · 資料更新於 <span class="updated">2026-11-28</span> · 數字以伺服器目前設定為準，改版時可能調整</footer>
 
 <script src="data.js"></script>
 <script src="items.js"></script>
