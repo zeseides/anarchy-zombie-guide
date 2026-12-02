@@ -74,14 +74,16 @@
     <a href="#boss"><span>04</span>BOSS</a>
     <a href="#horde"><span>05</span>屍潮</a>
     <a href="#loot"><span>06</span>搜刮</a>
-    <a href="#airdrop"><span>07</span>空投與墜機</a>
+    <a href="#airdrop"><span>07</span>空投與車隊</a>
     <a href="#radiation"><span>08</span>輻射區</a>
     <a href="#gear"><span>09</span>裝備與製作</a>
     <a href="#economy"><span>10</span>經濟</a>
     <a href="#level"><span>11</span>等級與組隊</a>
     <a href="#base"><span>12</span>基地與抄家</a>
-    <a href="#keys"><span>13</span>按鍵與指令</a>
-    <a href="#items"><span>14</span>物資圖鑑</a>
+    <a href="#hostage"><span>13</span>人質與搜身</a>
+    <a href="#k9"><span>14</span>軍犬夥伴</a>
+    <a href="#keys"><span>15</span>按鍵與指令</a>
+    <a href="#items"><span>16</span>物資圖鑑</a>
   </aside>
 
   <main>
@@ -94,14 +96,16 @@
         <a href="#boss"><span>04</span>BOSS</a>
         <a href="#horde"><span>05</span>屍潮</a>
         <a href="#loot"><span>06</span>搜刮</a>
-        <a href="#airdrop"><span>07</span>空投與墜機</a>
+        <a href="#airdrop"><span>07</span>空投與車隊</a>
         <a href="#radiation"><span>08</span>輻射區</a>
         <a href="#gear"><span>09</span>裝備與製作</a>
         <a href="#economy"><span>10</span>經濟</a>
         <a href="#level"><span>11</span>等級與組隊</a>
         <a href="#base"><span>12</span>基地與抄家</a>
-        <a href="#keys"><span>13</span>按鍵與指令</a>
-    <a href="#items"><span>14</span>物資圖鑑</a>
+    <a href="#hostage"><span>13</span>人質與搜身</a>
+    <a href="#k9"><span>14</span>軍犬夥伴</a>
+        <a href="#keys"><span>15</span>按鍵與指令</a>
+    <a href="#items"><span>16</span>物資圖鑑</a>
       </nav>
     </details>
 
@@ -114,8 +118,11 @@
         <li>在 FiveM 輸入連線代碼 <code>3ygojao</code>，或直接點上方「加入伺服器」</li>
         <li>進服後按 <kbd>F5</kbd> 選兵種。<strong>選了就永久鎖定，不能換</strong>，先看完 <a href="#class">02 兵種</a> 再決定</li>
         <li>輸入 <code>/checkin</code> 領每日簽到，第一天就有 $5,000 現金</li>
+        <li>領新手禮包：到洛聖都機場找「無政府末日補給官」，或直接輸入 <code>/starterpack</code>，每個角色只能領一次</li>
         <li>在安全區補好繃帶和子彈，再出城</li>
       </ol>
+
+      <div class="note">新手禮包內容：現金 $100,000、比特幣 100,000、水和普通麵包各 5 個、舊式乾電池 5 個、廢土無線電 1 台、X-9 濃縮急救針 2 支、過期病毒抑制劑 25%、T-7 機動強化針、Ω-細胞再生血清各 3 支</div>
 
       <h3>安全區</h3>
       <p>殭屍和 BOSS 進不了安全區。一離開安全區，附近 12 到 32 公尺內會立刻冒出 10 隻殭屍，所以出城前先把槍上膛。</p>
@@ -262,11 +269,11 @@
     <section id="horde">
       <span class="tag">05</span>
       <h2 class="sec">屍潮</h2>
-      <p class="sec-lede">大批殭屍圍攻一個據點，守住 3 分鐘</p>
+      <p class="sec-lede">大批殭屍從四面八方圍上來，撐過 3 分鐘</p>
       <p>屍潮有兩種觸發方式：</p>
       <ul>
-        <li><strong>定時</strong>：每小時一次，目標附近要有玩家</li>
-        <li><strong>槍聲太多</strong>：同一區 75 公尺內 20 秒開超過 35 槍，就會引來屍潮，同一區 5 分鐘內不會再觸發</li>
+        <li><strong>定時</strong>：每 10 分鐘一次，隨機挑一位在線玩家，屍潮直接在他身邊爆發。人在野外就要隨時有心理準備</li>
+        <li><strong>槍聲太多</strong>：85 公尺內 20 秒開到 30 槍，就會引來屍潮，同一區 2 分鐘內不會再觸發</li>
       </ul>
       <div class="stats">
         <div class="stat"><div class="label">持續</div><div class="fig">180<small>秒</small></div></div>
@@ -274,7 +281,7 @@
         <div class="stat"><div class="label">每 18 秒增援</div><div class="fig">+8<small>隻</small></div></div>
         <div class="stat"><div class="label">單場上限</div><div class="fig">45<small>隻</small></div></div>
       </div>
-      <p>屍潮殭屍 320 血、跑得很快、傷害是一般的 1.25 倍。可能被圍攻的地點：北方安全區大門、工業區基地 A、桑迪機場基地、佩立托前哨站。</p>
+      <p>屍潮殭屍 320 血、跑得很快、傷害是一般的 1.25 倍，會在 22 到 48 公尺外冒出來往你衝。全服同時最多 2 場屍潮。</p>
     </section>
 
     <section id="loot">
@@ -305,7 +312,7 @@
         </tbody>
       </table></div>
 
-      <p>垃圾桶在哪裡都一樣：殭屍心臟、殭屍手、殭屍腳，運氣好有 5% 開出金塊。廢車主要是廢金屬和變異體樣本。想查某樣東西在哪裡最好拿，用 <a href="#items">14 物資圖鑑</a>。</p>
+      <p>垃圾桶在哪裡都一樣：殭屍心臟、殭屍手、殭屍腳，運氣好有 5% 開出金塊。廢車主要是廢金屬和變異體樣本。想查某樣東西在哪裡最好拿，用 <a href="#items">16 物資圖鑑</a>。</p>
 
       <h3>死亡掉包</h3>
       <div class="note warn">死掉或重傷倒地時，身上的現金、黑錢、武器和物品會全部裝進一個箱子留在原地 15 分鐘，<strong>任何人都能打開</strong>。這就是「撤」的意義：搜到好東西，先回安全區放進倉庫</div>
@@ -313,7 +320,7 @@
 
     <section id="airdrop">
       <span class="tag">07</span>
-      <h2 class="sec">空投與墜機</h2>
+      <h2 class="sec">空投、墜機與車隊</h2>
       <p class="sec-lede">每 30 分鐘有一場，地圖會標出紅色警戒圈，10 分鐘內沒人拿走就消失</p>
       <div class="cards two">
         <div class="card">
@@ -328,6 +335,33 @@
         </div>
       </div>
       <p>空投點是玩家搶物資的熱點，帶隊友去。</p>
+
+      <h3 id="convoy">裝甲車隊</h3>
+      <p>有 2 人以上在線時，每 30 分鐘會發出一支裝甲車隊沿公路行駛，全服小地圖都看得到它在哪。40 分鐘內沒被攻破就會撤離消失。輸入 <code>/convoy</code> 看車隊情報和劫掠排行榜。</p>
+      <div class="cards three">
+        <div class="card">
+          <h4>黑金軍火重裝車隊</h4>
+          <p class="code">軍火 · 每台車 3 名護衛</p>
+          <dl><dd>叛亂份子裝甲車開道，運鈔裝甲車載貨，半履帶車殿後</dd></dl>
+        </div>
+        <div class="card">
+          <h4>CDC 末日車隊</h4>
+          <p class="code">物資 · 每台車 3 名護衛</p>
+          <dl><dd>鎮暴車開道，生化運輸車載貨，越野車殿後</dd></dl>
+        </div>
+        <div class="card">
+          <h4>廢土重裝補給列車</h4>
+          <p class="code">綜合戰略物資 · 每台車 4 名護衛</p>
+          <dl><dd>重裝車頭開道，指揮裝甲拖車載貨，機槍皮卡殿後，護衛拿重機槍</dd></dl>
+        </div>
+      </div>
+      <ol>
+        <li><strong>攔車</strong>：背包有重型攔截路障時按 <kbd>G</kbd> 擺在車隊前面，或直接集火主車</li>
+        <li><strong>打癱主車</strong>：主車耐久打到底就熄火，車上的重甲傭兵會全部下車架陣地</li>
+        <li><strong>破甲</strong>：到車尾按 <kbd>E</kbd> 裝熱熔炸藥，倒數 45 秒。這段時間全服都會收到警報，地圖出現 120 公尺的交戰紅區</li>
+        <li><strong>搜刮</strong>：艙門炸開後地上有 4 個物資箱，每個按 <kbd>E</kbd> 讀條 12 秒，開出現金和稀有物資</li>
+      </ol>
+      <div class="note warn">裝炸藥的 45 秒是最危險的時候，其他隊伍一定會來搶。留人守住四周</div>
     </section>
 
     <section id="radiation">
@@ -371,7 +405,7 @@
       </table></div>
 
       <h3 id="craft">工作台製作</h3>
-      <p>工作台在中央安全區和北方哨站。製作等級跟角色等級分開算，新角色就是 50 級，下表的配方現在都能直接做。材料多半是殭屍素材和金屬，完整配方查 <a href="#items">14 物資圖鑑</a>。</p>
+      <p>工作台在中央安全區和北方哨站。製作等級跟角色等級分開算，新角色就是 50 級，下表的配方現在都能直接做。材料多半是殭屍素材和金屬，完整配方查 <a href="#items">16 物資圖鑑</a>。</p>
       <div class="table-wrap"><table>
         <thead><tr><th>物品</th><th class="n">配方等級</th></tr></thead>
         <tbody>
@@ -406,10 +440,10 @@
       <div class="table-wrap"><table>
         <thead><tr><th>商店</th><th>賣什麼</th></tr></thead>
         <tbody>
-          <tr><td>24/7 便利商店</td><td>漢堡、水、汽水各 $1,000，修車包 $50,000，廢土無線電 $200,000，舊式乾電池 $1,000</td></tr>
-          <tr><td>補品商店</td><td>繃帶 $6,000，以及各種藥品</td></tr>
+          <tr><td>24/7 便利商店</td><td>漢堡、水、汽水各 $1,000，廢土無線電 $200,000，舊式乾電池 $1,000，尼龍束帶、重型鋼絲鉗、黑色粗麻頭套各 $300,000，生肉塊、烤肉排、軍用高能肉乾各 $5,000</td></tr>
+          <tr><td>補品商店</td><td>繃帶 $6,000，軍犬腎上腺素 $10,000，以及各種藥品</td></tr>
           <tr><td>軍火補給站</td><td>9mm 子彈 $80、刀、球棒、C4、大鐵鎚；手槍要持槍證</td></tr>
-          <tr><td>黑市軍火商<span class="sub">中央安全區</span></td><td>突擊步槍、霰彈槍、散彈與 5.56 子彈、防化服、防毒面具、濾芯、病毒抑制劑、抗體血清，全部收比特幣</td></tr>
+          <tr><td>黑市軍火商<span class="sub">中央安全區</span></td><td>突擊步槍、霰彈槍、散彈與 5.56 子彈、防化服、防毒面具、濾芯、病毒抑制劑、抗體血清、重型攔截路障，全部收比特幣</td></tr>
         </tbody>
       </table></div>
 
@@ -495,8 +529,62 @@
       </table></div>
     </section>
 
-    <section id="keys">
+    <section id="hostage">
       <span class="tag">13</span>
+      <h2 class="sec">人質與搜身</h2>
+      <p class="sec-lede">想搶人，先讓他投降。直接打死再摸屍這招在這裡行不通</p>
+      <ul>
+        <li>按 <kbd>X</kbd> 舉手投降。對方<strong>舉手或被束帶綁住</strong>時，才能搜他的身、打開他的背包</li>
+        <li>對著死掉的玩家搜身會被系統擋下，還會通知管理員</li>
+        <li>人質相關動作都在 <kbd>F7</kbd> 或 <code>/hostage</code> 的選單裡</li>
+      </ul>
+      <div class="table-wrap"><table>
+        <thead><tr><th>道具</th><th>作用</th></tr></thead>
+        <tbody>
+          <tr><td>尼龍束帶<span class="sub">24/7 便利商店 $300,000，用一次少一條</span></td><td>對方舉手時才能綁，讀條 3.5 秒。被綁的人不能用武器、跑、跳、上車，可以被你押著走、押上車</td></tr>
+          <tr><td>重型鋼絲鉗<span class="sub">24/7 便利商店 $300,000，不會消耗</span></td><td>剪開束帶救人，讀條 4 秒</td></tr>
+          <tr><td>黑色粗麻頭套<span class="sub">24/7 便利商店 $300,000，取下會退回</span></td><td>套上後對方畫面全黑，看不到你把他帶去哪</td></tr>
+        </tbody>
+      </table></div>
+      <p>被綁的人每 15 秒可以按 <kbd>E</kbd> 試著掙脫。手上拿刀、開山刀、彈簧刀、匕首或酒瓶，可以對被綁的人執行處決，讀條 5 秒，隊友來得及就能救。</p>
+      <div class="note warn">被綁的時候下線，系統會記錄並通報管理員</div>
+    </section>
+
+    <section id="k9">
+      <span class="tag">14</span>
+      <h2 class="sec">軍犬夥伴</h2>
+      <p class="sec-lede">荒野裡會出現流浪犬，餵生肉就有機會收編成永久夥伴</p>
+      <p>每位玩家附近最多會有 2 隻流浪犬，出現在 35 到 75 公尺外。背包帶著生肉塊靠近，按 <kbd>E</kbd> 餵牠，就有機會收編。收編後按 <kbd>F3</kbd>（或 <code>/k9menu</code>）打開軍犬選單。</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th>犬種</th><th class="n">血量</th><th class="n">咬合</th><th class="n">偵測</th><th class="n">收編機率</th><th>特長</th></tr></thead>
+        <tbody>
+          <tr><td>羅威納犬</td><td class="n">300</td><td class="n">35</td><td class="n">35 m</td><td class="n">65%</td><td>最耐打，正面咬殭屍</td></tr>
+          <tr><td>德國牧羊犬</td><td class="n">260</td><td class="n">28</td><td class="n">45 m</td><td class="n">55%</td><td>均衡，嗅探物資 +15%</td></tr>
+          <tr><td>西伯利亞哈士奇</td><td class="n">220</td><td class="n">20</td><td class="n">50 m</td><td class="n">75%</td><td>偵測最遠，嗅探物資 +25%</td></tr>
+        </tbody>
+      </table></div>
+      <h3>忠誠度</h3>
+      <p>餵食會提高忠誠度，忠誠度越高會的事越多：</p>
+      <div class="stats">
+        <div class="stat"><div class="label">主動咬殭屍</div><div class="fig">30<small>%</small></div></div>
+        <div class="stat"><div class="label">草叢嗅探物資</div><div class="fig">50<small>%</small></div></div>
+        <div class="stat"><div class="label">低吼預警</div><div class="fig">70<small>%</small></div></div>
+        <div class="stat"><div class="label">嗅探冷卻</div><div class="fig">2<small>分鐘</small></div></div>
+      </div>
+      <p>嗅探會在附近刨出舊式乾電池、末日罐頭、水、抗體血清、9mm 子彈，運氣好有三級防彈衣，詳細機率查 <a href="#items">16 物資圖鑑</a>。低吼預警是有非隊友玩家蹲著靠近、或變異體接近時，狗會朝那個方向低吼提醒你。</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th>食物<span class="sub">24/7 便利商店各 $5,000</span></th><th class="n">忠誠度</th><th class="n">飽食度</th><th class="n">回血</th></tr></thead>
+        <tbody>
+          <tr><td>生肉塊</td><td class="n">+8</td><td class="n">+30</td><td class="n">30</td></tr>
+          <tr><td>烤肉排</td><td class="n">+12</td><td class="n">+50</td><td class="n">60</td></tr>
+          <tr><td>軍用高能肉乾</td><td class="n">+20</td><td class="n">+40</td><td class="n">100</td></tr>
+        </tbody>
+      </table></div>
+      <div class="note">飽食度每分鐘掉 2 點，掉到 0 狗會開始扣血。狗陣亡後用軍犬腎上腺素（補品商店 $10,000）救回來，但忠誠度會扣 25</div>
+    </section>
+
+    <section id="keys">
+      <span class="tag">15</span>
       <h2 class="sec">按鍵與指令</h2>
       <p class="sec-lede">按鍵可以在 FiveM 設定 → 按鍵綁定 → FiveM 裡自己改</p>
       <div class="table-wrap"><table>
@@ -510,9 +598,11 @@
           <tr><td><kbd>H</kbd></td><td>醫療兵倒地自救</td></tr>
           <tr><td><kbd>E</kbd></td><td>工程兵收回護欄、和 NPC 互動</td></tr>
           <tr><td><kbd>N</kbd></td><td>夜視鏡</td></tr>
-          <tr><td><kbd>G</kbd></td><td>手電筒</td></tr>
+          <tr><td><kbd>G</kbd></td><td>手電筒；背包有重型攔截路障時是擺路障</td></tr>
+          <tr><td><kbd>X</kbd></td><td>舉手投降</td></tr>
+          <tr><td><kbd>F3</kbd></td><td>軍犬選單</td></tr>
           <tr><td><kbd>~</kbd></td><td>在線玩家列表</td></tr>
-          <tr><td><kbd>F7</kbd></td><td>生存終端、轉蛋、簽到、每日任務共用這顆鍵，建議直接打指令</td></tr>
+          <tr><td><kbd>F7</kbd></td><td>生存終端、轉蛋、簽到、每日任務、人質選單共用這顆鍵，建議直接打指令</td></tr>
           <tr><td><kbd>F9</kbd></td><td>廢土無線電（背包要有無線電）</td></tr>
         </tbody>
       </table></div>
@@ -521,18 +611,22 @@
         <tbody>
           <tr><td><code>/anarchy</code></td><td>生存終端：等級、天賦、組隊</td></tr>
           <tr><td><code>/checkin</code></td><td>每日簽到</td></tr>
+          <tr><td><code>/starterpack</code></td><td>領新手禮包（每個角色一次）</td></tr>
           <tr><td><code>/daily</code></td><td>每日任務</td></tr>
           <tr><td><code>/gacha</code></td><td>轉蛋</td></tr>
           <tr><td><code>/crypto</code></td><td>加密貨幣交易所</td></tr>
           <tr><td><code>/539</code></td><td>539 彩券</td></tr>
           <tr><td><code>/build</code></td><td>基地建造</td></tr>
+          <tr><td><code>/convoy</code></td><td>裝甲車隊情報與劫掠排行榜</td></tr>
+          <tr><td><code>/hostage</code></td><td>人質與搜身選單</td></tr>
+          <tr><td><code>/k9menu</code></td><td>軍犬選單</td></tr>
           <tr><td><code>/selectclass</code></td><td>選兵種</td></tr>
         </tbody>
       </table></div>
       <p class="muted">還有問題，到 <a href="https://discord.gg/qv4gDWRHey">Discord</a> 問</p>
     </section>
     <section id="items">
-      <span class="tag">14</span>
+      <span class="tag">16</span>
       <h2 class="sec">物資圖鑑</h2>
       <p class="sec-lede">輸入物品名稱，查它從哪裡拿、拿來做什麼。資料直接從伺服器設定產生</p>
       <div class="finder">

@@ -6,7 +6,7 @@
   const count = document.getElementById('count');
   const chips = document.getElementById('chips');
   const popular = ['iron', 'gold', 'pubg_vest_3', 'mask_filter', 'weapon_carbinerifle', 'zombie_skin', 'diamond', 'bandage'];
-  const kindLink = { 商店: '#shops', 製作: '#craft', 搜刮: '#loot-zones', 殭屍: '#zombies', BOSS: '#boss', 事件: '#airdrop', 輻射區: '#radiation', 任務: '#escort', 每日任務: '#daily', 轉蛋: '#gacha', 簽到: '#checkin' };
+  const kindLink = { 商店: '#shops', 製作: '#craft', 搜刮: '#loot-zones', 殭屍: '#zombies', BOSS: '#boss', 事件: '#airdrop', 輻射區: '#radiation', 任務: '#escort', 每日任務: '#daily', 轉蛋: '#gacha', 簽到: '#checkin', 軍犬: '#k9', 新手禮包: '#start' };
   let focusId = null;
 
   const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -26,7 +26,8 @@
   const card = (it) => {
     const icon = it.img ? `<img src="${esc(it.img)}" alt="" loading="lazy" width="48" height="48">` : '<span class="noimg"></span>';
     const rows = it.sources.map((s) => {
-      const where = kindLink[s.kind] ? `<a href="${kindLink[s.kind]}">${esc(s.where)}</a>` : esc(s.where);
+      const href = s.where === '裝甲車隊' ? '#convoy' : kindLink[s.kind];
+      const where = href ? `<a href="${href}">${esc(s.where)}</a>` : esc(s.where);
       const detail = s.need ? s.need.map((n) => `${itemLink(n.id, n.label)} ×${num(n.count)}`).join('、') : esc(s.detail);
       return `<tr><td class="kind">${esc(s.kind)}</td><td>${where}</td><td class="${s.need ? 'need' : 'n'}">${detail}</td></tr>`;
     }).join('');
