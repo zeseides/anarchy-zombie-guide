@@ -65,7 +65,7 @@ b { color: var(--text); font-weight: 600; }
           mask-image: linear-gradient(to bottom, #000 62%, transparent);
 }
 .hero-copy {
-  max-width: 1120px;
+  max-width: 1244px;
   margin: -96px auto 0;
   position: relative;
   padding: 0 clamp(20px, 4vw, 40px) 64px;
@@ -76,8 +76,8 @@ h1 { margin: 0 0 16px; max-width: 18em; font-size: clamp(30px, 4vw, 44px); line-
 .actions { display: flex; align-items: center; gap: 24px; flex-wrap: wrap; }
 
 .layout {
-  display: grid; grid-template-columns: 200px minmax(0, 760px); gap: 80px; justify-content: center;
-  max-width: 1120px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 40px) 64px;
+  display: grid; grid-template-columns: 200px minmax(0, 900px); gap: 64px; justify-content: center;
+  max-width: 1244px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 40px) 64px;
 }
 .toc { position: sticky; top: 96px; align-self: start; display: flex; flex-direction: column; gap: 4px; padding-top: 48px; }
 .toc p { margin: 0 0 8px; font-size: 14px; color: var(--text-3); }
@@ -88,6 +88,15 @@ h1 { margin: 0 0 16px; max-width: 18em; font-size: clamp(30px, 4vw, 44px); line-
 main { min-width: 0; }
 section:not(.hero) { padding: 48px 0 24px; border-top: 1px solid var(--line); }
 section p { max-width: 40em; }
+.blocks { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 24px; }
+.block { padding: 4px 24px 8px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; }
+.block.wide, .block:only-child { grid-column: 1 / -1; }
+.block h3 { margin-top: 20px; }
+.block table { min-width: 0; width: 100%; }
+.block th, .block td { padding-right: 16px; }
+.block > :last-child { margin-bottom: 16px; }
+#cars .roster { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 32px; }
+#cars .roster > div { grid-template-columns: 96px 1fr; }
 
 h2 {
   display: flex; align-items: baseline; gap: 16px;
@@ -145,6 +154,7 @@ section.join { display: grid; grid-template-columns: 240px 1fr; gap: 48px; align
 footer { padding: 32px; text-align: center; font-size: 14px; color: var(--text-3); border-top: 1px solid var(--line); }
 
 @media (max-width: 1000px) {
+  .blocks, #cars .roster { grid-template-columns: 1fr; }
   .layout { grid-template-columns: minmax(0, 760px); }
   .toc { display: none; }
   .hero-copy { max-width: 840px; }
