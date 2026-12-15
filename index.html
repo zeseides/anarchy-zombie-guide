@@ -42,6 +42,18 @@
   </div>
 </section>
 
+<div class="layout">
+<nav class="toc" aria-label="目錄">
+  <p>目錄</p>
+  <a href="#start"><span>I</span>進城第一步</a>
+  <a href="#jobs"><span>II</span>公職與企業</a>
+  <a href="#work"><span>III</span>合法打工</a>
+  <a href="#crime"><span>IV</span>地下經濟</a>
+  <a href="#cars"><span>V</span>改車與競速</a>
+  <a href="#crews"><span>VI</span>組織與幫派</a>
+  <a href="#safe"><span>VII</span>安全區與監獄</a>
+  <a href="#keys"><span>VIII</span>按鍵與指令</a>
+</nav>
 <main>
 
 <section id="start">
@@ -200,8 +212,17 @@
 </section>
 
 </main>
+</div>
 
 <footer>灰燼之城 ASHEN CITY · 數字取自伺服器設定，最後更新 2026-12-15</footer>
 
+<script>
+const links = [...document.querySelectorAll('.toc a')];
+const io = new IntersectionObserver(es => es.forEach(e => {
+  if (!e.isIntersecting) return;
+  links.forEach(a => a.classList.toggle('on', a.hash === '#' + e.target.id));
+}), { rootMargin: '-30% 0px -60% 0px' });
+links.forEach(a => io.observe(document.querySelector(a.hash)));
+</script>
 </body>
 </html>
