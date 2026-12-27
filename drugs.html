@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>毒品教學｜灰燼之城 ASHEN CITY</title>
+<meta name="description" content="灰燼之城毒品教學：野生大麻、自己種大麻、煮冰毒、賣貨與毒癮，成本和產量都來自伺服器實際設定">
+<meta name="theme-color" content="#0d0a12">
+<meta property="og:title" content="毒品教學｜灰燼之城">
+<meta property="og:description" content="三條賺黑錢的路線，從採集到賣貨一次看懂。">
+<meta property="og:image" content="img/emblem.webp">
+<link rel="icon" href="img/emblem.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Noto+Serif+TC:wght@400;600;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <a class="brand" href="./">灰燼之城<span>ASHEN CITY</span></a>
+  <nav>
+    <a href="./">城市指南</a>
+    <a href="#wild">野生大麻</a>
+    <a href="#grow">自己種</a>
+    <a href="#meth">冰毒</a>
+    <a href="#sell">賣貨</a>
+    <a class="btn" href="https://discord.gg/hfDTuRHP9P">加入 Discord</a>
+  </nav>
+</header>
+
+<div class="layout">
+<nav class="toc" aria-label="目錄">
+  <p>毒品教學</p>
+  <a href="#intro"><span>I</span>先看這裡</a>
+  <a href="#wild"><span>II</span>野生大麻</a>
+  <a href="#grow"><span>III</span>自己種大麻</a>
+  <a href="#meth"><span>IV</span>冰毒</a>
+  <a href="#sell"><span>V</span>賣貨</a>
+  <a href="#use"><span>VI</span>吸食與毒癮</a>
+  <a href="./"><span>←</span>回城市指南</a>
+</nav>
+<main>
+
+<section id="intro" class="first">
+  <p class="kicker">地下經濟</p>
+  <h1>毒品教學</h1>
+  <p class="lede">城裡有三條路線：採野生大麻、自己種大麻、煮冰毒。做出來的貨拿去給毒販，換到的是黑錢。</p>
+
+  <div class="blocks">
+    <div class="block wide">
+    <h3>三條路線比一比</h3>
+    <table>
+      <tr><th>路線</th><th>成本</th><th>一輪時間</th><th>一輪產量</th><th>基準價</th></tr>
+      <tr><td>野生大麻</td><td>免費</td><td>約 1 分半</td><td>2 包</td><td>每包 $260</td></tr>
+      <tr><td>自己種大麻</td><td>種子 $200 起</td><td>45 分鐘</td><td>每株 3 到 5 包</td><td>每包 $200 到 $370</td></tr>
+      <tr><td>冰毒</td><td>每鍋 $520</td><td>3 分鐘</td><td>2 包</td><td>每包 $800</td></tr>
+    </table>
+    <p class="note">基準價是行情持平時的價格。實際收購價會在基準價的 0.3 到 2 倍之間浮動。</p>
+    </div>
+  </div>
+  <p>互動都用 <kbd>Alt</kbd> 對準目標再選。即時行情在 <kbd>F9</kbd> 玩家選單的「黑市」。</p>
+</section>
+
+<section id="wild">
+  <h2><span>II</span>野生大麻</h2>
+  <p>不用本錢，適合剛進城的人。缺點是要跑兩個點，路程長。</p>
+
+  <div class="flow">
+    <figure><img src="img/drugs/cannabis.png" alt="大麻草" width="96" height="96" loading="lazy"><figcaption>大麻草 ×4</figcaption></figure>
+    <i>→</i>
+    <figure><img src="img/drugs/marijuana.png" alt="大麻" width="96" height="96" loading="lazy"><figcaption>大麻 ×2</figcaption></figure>
+    <i>→</i>
+    <figure><img src="img/drugs/black_money.png" alt="黑錢" width="96" height="96" loading="lazy"><figcaption>黑錢</figcaption></figure>
+  </div>
+
+  <ol class="steps">
+    <li><b>到北邊海岸採集</b>地圖上找「野生大麻」圖示，範圍用紅圈標出來。對準採集點選「採集大麻草」，每次 15 秒拿到 1 株。</li>
+    <li><b>到加工點加工</b>地圖上找「大麻加工」圖示。對準加工點選「加工大麻」，每次吃掉 4 株大麻草，20 秒後拿到 2 包大麻。</li>
+    <li><b>找毒販賣掉</b>看下面的<a href="#sell">賣貨</a>。</li>
+  </ol>
+  <p class="note">採集和加工時不能移動，被打斷就要重來。一次多採一點再去加工，省得來回跑。</p>
+</section>
+
+<section id="grow">
+  <h2><span>III</span>自己種大麻</h2>
+  <p>在自己的房子裡種，每間房最多 10 株，45 分鐘長大。前期要花錢買種子，但收成會退 2 顆種子，種一次之後就不用再買。</p>
+
+  <div class="flow">
+    <figure><img src="img/drugs/weed_white-widow_seed.png" alt="大麻種子" width="96" height="96" loading="lazy"><figcaption>種子</figcaption></figure>
+    <i>+</i>
+    <figure><img src="img/drugs/weed_nutrition.png" alt="肥料" width="96" height="96" loading="lazy"><figcaption>肥料</figcaption></figure>
+    <i>+</i>
+    <figure><img src="img/drugs/empty_weed_bag.png" alt="空大麻袋" width="96" height="96" loading="lazy"><figcaption>空大麻袋</figcaption></figure>
+    <i>→</i>
+    <figure><img src="img/drugs/weed_white-widow.png" alt="大麻成品" width="96" height="96" loading="lazy"><figcaption>成品</figcaption></figure>
+  </div>
+
+  <ol class="steps">
+    <li><b>買材料</b>到沙漠實驗室門口找供應商，對準他選「購買原料」，用現金付。種子、肥料 $20、空大麻袋 $8 都在這裡買。</li>
+    <li><b>回家種下去</b>在房子裡使用種子，把盆栽放好。</li>
+    <li><b>照顧 45 分鐘</b>期間用肥料補養分。</li>
+    <li><b>收成</b>長大後帶著空大麻袋去收，每包成品要用掉 1 個袋子。收成會另外拿回 2 顆種子。</li>
+  </ol>
+
+  <div class="blocks">
+    <div class="block wide">
+    <h3>六個品種</h3>
+    <table class="icons">
+      <tr><th></th><th>品種</th><th>種子</th><th>每株收成</th><th>基準價（每包）</th><th>每株賣得</th></tr>
+      <tr><td><img src="img/drugs/weed_white-widow.png" alt="" width="40" height="40" loading="lazy"></td><td>白寡婦</td><td>$200</td><td>5 包</td><td>$200</td><td>$1,000</td></tr>
+      <tr><td><img src="img/drugs/weed_skunk.png" alt="" width="40" height="40" loading="lazy"></td><td>臭鼬</td><td>$320</td><td>5 包</td><td>$230</td><td>$1,150</td></tr>
+      <tr><td><img src="img/drugs/weed_purple-haze.png" alt="" width="40" height="40" loading="lazy"></td><td>紫霧</td><td>$480</td><td>4 包</td><td>$260</td><td>$1,040</td></tr>
+      <tr><td><img src="img/drugs/weed_og-kush.png" alt="" width="40" height="40" loading="lazy"></td><td>OG Kush</td><td>$640</td><td>4 包</td><td>$290</td><td>$1,160</td></tr>
+      <tr><td><img src="img/drugs/weed_amnesia.png" alt="" width="40" height="40" loading="lazy"></td><td>失憶</td><td>$800</td><td>3 包</td><td>$330</td><td>$990</td></tr>
+      <tr><td><img src="img/drugs/weed_ak47.png" alt="" width="40" height="40" loading="lazy"></td><td>AK-47</td><td>$1,000</td><td>3 包</td><td>$370</td><td>$1,110</td></tr>
+    </table>
+    <p class="note">貴的品種每株包數少，一株賺的其實差不多。差別在背包：一樣的錢，高級品種佔的重量比較少，一趟能帶更多去賣。</p>
+    </div>
+  </div>
+</section>
+
+<section id="meth">
+  <h2><span>IV</span>冰毒</h2>
+  <p>單價最高，三分鐘一鍋。要先墊原料錢，實驗室也是最容易被盯上的地方。</p>
+
+  <div class="flow">
+    <figure><img src="img/drugs/pseudoephedrine.png" alt="偽麻黃鹼" width="96" height="96" loading="lazy"><figcaption>偽麻黃鹼 ×3</figcaption></figure>
+    <i>+</i>
+    <figure><img src="img/drugs/acid.png" alt="酸" width="96" height="96" loading="lazy"><figcaption>酸 ×2</figcaption></figure>
+    <i>→</i>
+    <figure><img src="img/drugs/meth.png" alt="冰毒" width="96" height="96" loading="lazy"><figcaption>冰毒 ×2</figcaption></figure>
+  </div>
+
+  <ol class="steps">
+    <li><b>買原料</b>實驗室門口的供應商：偽麻黃鹼 $120、酸 $80，付現金，一次最多買 20 個。一鍋的原料是 $520。</li>
+    <li><b>進實驗室</b>對準門口選「進入」。</li>
+    <li><b>開煮</b>走到爐台選「製作冰毒」，煮完拿到 2 包。</li>
+    <li><b>等 3 分鐘再煮下一鍋</b>原料可以一次買齊，在裡面連續煮。</li>
+  </ol>
+  <p class="note">一鍋成本 $520，行情持平時賣 $1,600，淨賺約 $1,080。</p>
+</section>
+
+<section id="sell">
+  <h2><span>V</span>賣貨</h2>
+  <p>城裡有三個毒販，分別在維斯普奇海灘、格羅夫街和沙灘鎮。三個人出價不一樣，自己比較。</p>
+
+  <ol class="steps">
+    <li><b>先看行情</b>按 <kbd>F9</kbd> 打開玩家選單的「黑市」。行情每 30 秒動一次，賣的人越多跌越快，沒人賣會慢慢漲回來。</li>
+    <li><b>找毒販</b>對準他選「賣貨」，選品項和數量。選單上會直接寫他這裡收多少。</li>
+    <li><b>等 5 秒交易</b>完成後拿到黑錢。每次最多賣 20 包，賣完要等 20 秒才能再賣。</li>
+  </ol>
+
+  <div class="blocks">
+    <div class="block">
+    <h3>會被報警</h3>
+    <p>每次交易有 25% 機率被路人報案。警察會收到大概的範圍，不是精確位置，賣完就走。</p>
+    </div>
+    <div class="block">
+    <h3>黑錢</h3>
+    <p>黑錢不能當現金花。城裡藏著一家只收黑錢的軍火店，位置自己打聽。</p>
+    </div>
+  </div>
+</section>
+
+<section id="use">
+  <h2><span>VI</span>吸食與毒癮</h2>
+  <p>在背包裡使用毒品就是吸食。效果持續 5 分鐘：跑得比較快、每 5 秒回一點血。剛吸完會有 1 分鐘副作用。</p>
+
+  <div class="blocks">
+    <div class="block wide">
+    <h3>毒癮等級</h3>
+    <p>吸食會累積毒癮，一共 5 級。每 3 分鐘只算一次，連續狂吸沒有用。冰毒累積的速度是大麻的 3 倍。</p>
+    <table>
+      <tr><th>每升一級</th><th>變化</th></tr>
+      <tr><td>跑速</td><td>再 +2%</td></tr>
+      <tr><td>回血</td><td>每 5 秒再 +2</td></tr>
+      <tr><td>副作用</td><td>減輕 20%，滿級完全沒有</td></tr>
+      <tr><td>採集、加工、賣價</td><td>各 +5%</td></tr>
+    </table>
+    </div>
+    <div class="block wide">
+    <h3>戒斷</h3>
+    <p>超過 20 分鐘沒吸就會開始戒斷，每隔幾分鐘發作一次。等級低只是畫面發灰幾秒，等級高會加上手抖，滿級發作時還會扣血。</p>
+    <p>不想再碰的話，戒斷期間毒癮會慢慢往下掉，大約每小時掉 3%。</p>
+    </div>
+  </div>
+</section>
+
+</main>
+</div>
+
+<footer>灰燼之城 ASHEN CITY · 數字取自伺服器設定，最後更新 2026-12-27 · <a href="./">回城市指南</a></footer>
+
+<script>
+const links = [...document.querySelectorAll('.toc a[href^="#"]')];
+const io = new IntersectionObserver(es => es.forEach(e => {
+  if (!e.isIntersecting) return;
+  links.forEach(a => a.classList.toggle('on', a.hash === '#' + e.target.id));
+}), { rootMargin: '-30% 0px -60% 0px' });
+links.forEach(a => io.observe(document.querySelector(a.hash)));
+</script>
+</body>
+</html>
